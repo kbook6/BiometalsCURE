@@ -1,6 +1,6 @@
 # BiometalsCURE
-Side research on heme and hemoglobin related genetic disorders as a part of the Biochemistry II Laboratory capstone project. This project was also my capstone for the international program designation.
-Below is the write-up requirement for the international program designation. 
+Capstone Research Project in Biochemistry II Laboratory for the Georgia Tech International Plan. Explored heme and hemoglobin related genetic disorders in the 1000 Genomes Project.    
+Below is the write-up requirement for the international program designation.   
 --------------------------------------------------------------------------------------------------------------------------------------------------
 **Heme and Hemoglobin Related Genetic Disorders** 
 **IP Capstone Project | Katherine Book | Fall 2024**
